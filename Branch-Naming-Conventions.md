@@ -23,7 +23,7 @@ Consistent branch names make it easy to understand what the branch is about and 
 | `refactor/` | Code restructuring without behavior change | `refactor/30-split-pet-service`    |
 | `test/`     | Adding or updating tests                   | `test/48-pet-search-endpoint`      |
 | `chore/`    | Maintenance, dependencies, tooling, CI     | `chore/21-upgrade-dependencies`    |
-
+| `release/`  | For branches preparing a release           | `release/v1.2.0`                   |
 
 ## Best Practices
 1. Use the Right Type\
