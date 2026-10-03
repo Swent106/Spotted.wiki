@@ -1,0 +1,1 @@
+Coursework for CS-311 Software Enterprise (SwEnt), EPFL.
