@@ -31,7 +31,22 @@ people. The people who could actually help, those nearby right now, rarely find 
 ## Team
 | Name | GitHub |
 |---|---|
-| … | @… |
+| aziz marzougui| @aziz-marzougui106 |
+| Khaled darghouth | @darghouth |
+| Louis | @Otryz |
+| rayen elefrit | @rayena|
+| abdelaziz mestiri | @abdelazizmestir-collab |
+| skander mahbouli | @skander-mahbouli |
+| moez bouchnek | @parmesan8 |
+
+## Supervisors
+| Name | GitHub |
+|---|---|
+| George Candea | @candea |
+| zhekai jiang | @zhekai-jiang |
+| Morgane Eléonore Magnin | @memagnin|
+| Nils Caspar | @nils-caspar |
+
 
 Scrum Master and Product Owner rotate every sprint; see the board for the current roles.
 
@@ -93,5 +108,5 @@ not during it. The Scrum Master notes blockers and follows up.
 3. Start the Firebase emulators: `firebase emulators:start`
 4. Build and test: `./gradlew assembleDebug testDebugUnitTest connectedDebugAndroidTest`
 
-More details: [Git guide](Git-Guide) · [AGENTS.md](https://github.com/Swent106/Spotted/blob/main/AGENTS.md)
+More details: [Git guide](https://github.com/Swent106/Spotted/blob/main/utils/git-guide.md) · [AGENTS.md](https://github.com/Swent106/Spotted/blob/main/AGENTS.md)
 Coursework for CS-311 Software Enterprise (SwEnt), EPFL.
