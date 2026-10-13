@@ -33,7 +33,7 @@ people. The people who could actually help, those nearby right now, rarely find 
 |---|---|
 | aziz marzougui| @aziz-marzougui106 |
 | Khaled darghouth | @darghouth |
-| Louis | @Otryz |
+| Louis Equis | @Otryz |
 | rayen elefrit | @rayena|
 | abdelaziz mestiri | @abdelazizmestir-collab |
 | skander mahbouli | @skander-mahbouli |
