@@ -23,10 +23,10 @@ people. The people who could actually help, those nearby right now, rarely find 
 
 ## M1 deliverables
 - 🎨 **Figma (version "M1"):** [link](https://www.figma.com/design/Bb3hpy0YXe1jnjbBdt3Puk/Spotted-%E2%80%94-App-Screens?node-id=0-1&m=dev)
-- 🏗️ **Architecture diagram:** [Architecture](Architecture) (source file in `docs/architecture/`)
+- 🏗️ **Architecture diagram:** [Architecture](https://www.figma.com/design/tvUU1ohDCfMZ88Mc32HG7s/Architecture-Diagram?node-id=0-1&p=f&m=dev) (source file in `docs/architecture/`)
 - 📱 **M1 APK:** [GitHub Actions run](https://github.com/Swent106/Spotted/actions/runs/...)
   → download from the run's **Artifacts** section
-- 📋 **Scrum board (Product and Sprint Backlogs):** [GitHub Project](https://github.com/...)
+- 📋 **Scrum board (Product and Sprint Backlogs):** [GitHub Project](https://github.com/orgs/Swent106/projects/1/views/1)
 
 ## Team
 | Name | GitHub |
