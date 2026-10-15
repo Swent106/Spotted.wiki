@@ -56,4 +56,20 @@ Scrum Master and Product Owner rotate every sprint; see the board for the curren
 3. Start the Firebase emulators: `firebase emulators:start`
 4. Build and test: `./gradlew assembleDebug testDebugUnitTest connectedDebugAndroidTest`
 
+
+## Install the M1 app
+
+- **APK:** [GitHub Actions run](link-to-run) (Artifacts → spotted-apk) · or [direct download](link-to-release-apk)
+- **Requirements:** Android 9 or newer, a Google account
+
+1. Download the APK on your phone (unzip it first if it came from the Actions run).
+2. Open it and allow "Install unknown apps" when Android asks.
+3. Open Spotted and sign in with Google.
+
+**What you can try:** sign in → fill in your profile → add a pet (photo from gallery or camera)
+→ see your pets and lost pets nearby on Home → report your pet missing → sign out and sign in with another account.
+
+Not available yet in M1: [list buttons that show "Not available yet"].
+
+
 More details: [Git guide](https://github.com/Swent106/Spotted/blob/main/utils/git-guide.md) · [AGENTS.md](https://github.com/Swent106/Spotted/blob/main/AGENTS.md)
