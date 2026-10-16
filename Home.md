@@ -26,7 +26,7 @@ people. The people who could actually help, those nearby right now, rarely find 
 - 🏗️ **Architecture diagram:** [Architecture](https://www.figma.com/design/tvUU1ohDCfMZ88Mc32HG7s/Architecture-Diagram?node-id=0-1&p=f&m=dev) (source file in `docs/architecture/`)
 - 📱 **M1 APK:** [GitHub Actions run](https://github.com/Swent106/Spotted/actions/runs/...)
   → download from the run's **Artifacts** section
-- 📋 **Scrum board (Product and Sprint Backlogs):** [GitHub Project](https://github.com/orgs/Swent106/projects/1/views/1)
+- 📋 **Scrum board (Product and Sprint Backlogs):** [GitHub Project](https://github.com/Swent106/Spotted/actions/runs/38860210771)
 
 ## Team
 | Name | GitHub |
