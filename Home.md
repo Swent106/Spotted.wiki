@@ -28,6 +28,11 @@ people. The people who could actually help, those nearby right now, rarely find 
   → download from the run's **Artifacts** section
 - 📋 **Scrum board (Product and Sprint Backlogs):** [GitHub Project](https://github.com/orgs/Swent106/projects/1/views/1)
 
+## M2 deliverables
+- 🎨 **Figma (page "M2"):** [link](https://www.figma.com/design/Bb3hpy0YXe1jnjbBdt3Puk/Spotted---M1?node-id=0-1&m=dev)
+  · [clickable prototype](https://www.figma.com/proto/Bb3hpy0YXe1jnjbBdt3Puk/Spotted---M1?node-id=2-2&starting-point-node-id=2-2)
+  → every screen has a link to its user story above it; dark mode is in section 5
+
 ## Team
 | Name | GitHub |
 |---|---|
