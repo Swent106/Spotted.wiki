@@ -50,3 +50,24 @@ not during it. The Scrum Master notes blockers and follows up.
 - Notes the blockers and follows up on them after the meeting.
 - Documents **one stand-up per sprint** on Steve (who attended, each member's answers, the
   blockers and what was decided).
+
+## Claiming a PR review                                                                                                                               
+                                                                                                                                                        
+  So that two people don't review the same PR and no PR waits without a reviewer, a review is                                                           
+  **claimed** before it starts.                                                                                                                         
+                                                                                                                                                        
+  **Claim it**                                                                                                                                          
+  - Before you start reviewing, comment **`TAKEN`** on the PR and add yourself as a reviewer.                                                           
+  - The first `TAKEN` wins. Don't review a PR someone else has already taken; pick another one.                                                         
+  - Post your first review **within 24 hours** of your `TAKEN`, and always early enough for the PR                                                      
+    to be merged before the sprint deadline.                                                                                                            
+  - Can't do it after all? Comment **`RELEASED`** on the PR so someone else can take it.                                                                
+                                                                                                                                                        
+  **Claim left undone**                                                                                                                                 
+  1. If the reviewer has posted no review **4 hours** after `TAKEN`, the PR author reminds them                                                        
+     in a PR comment.                                                                                                                                   
+  2. Still nothing **2 hours** later (or the sprint deadline is getting close), the author asks                                                        
+     the **Scrum Master** in `#planning`, with the PR link.                                                                                             
+  3. The Scrum Master comments **`REASSIGNED @new-reviewer`** on the PR. This overrides the                                                             
+     `TAKEN` claim: the new reviewer does the review, and the previous one is removed from the                                                          
+     reviewers. Only the Scrum Master uses `REASSIGNED`.
