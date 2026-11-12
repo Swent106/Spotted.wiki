@@ -32,8 +32,8 @@ people. The people who could actually help, those nearby right now, rarely find 
 - 🎨 **Figma (page "M2"):** [link](https://www.figma.com/design/Bb3hpy0YXe1jnjbBdt3Puk/Spotted---M1?node-id=0-1&m=dev)
   · [clickable prototype](https://www.figma.com/proto/Bb3hpy0YXe1jnjbBdt3Puk/Spotted---M1?node-id=2-2&starting-point-node-id=2-2)
   → every screen has a link to its user story above it; dark mode is in section 5
-- 🏗️ **Architecture diagram (M2):** [Full Diagram.svg](https://github.com/Swent106/Spotted/blob/main/docs/architecture/Full%20Diagram.svg)
-  · editable source: [architecture.excalidraw](https://github.com/Swent106/Spotted/blob/main/docs/architecture/architecture.excalidraw) (open it in https://excalidraw.com)
+- 🏗️ **Architecture diagram (M2):** [architecture-m2.svg](https://github.com/Swent106/Spotted/wiki/images/architecture-m2.svg)
+  · editable source: `docs/architecture/architecture.excalidraw` in the repo (open it in https://excalidraw.com)
 
 ## Team
 | Name | GitHub |
