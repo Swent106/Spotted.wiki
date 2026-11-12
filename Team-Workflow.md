@@ -59,7 +59,7 @@ not during it. The Scrum Master notes blockers and follows up.
   **Claim it**                                                                                                                                          
   - Before you start reviewing, comment **`TAKEN`** on the PR and add yourself as a reviewer.                                                           
   - The first `TAKEN` wins. Don't review a PR someone else has already taken; pick another one.                                                         
-  - Post your first review **within 24 hours** of your `TAKEN`, and always early enough for the PR                                                      
+  - Post your first review **within 4 hours** of your `TAKEN`, and always early enough for the PR                                                      
     to be merged before the sprint deadline.                                                                                                            
   - Can't do it after all? Comment **`RELEASED`** on the PR so someone else can take it.                                                                
                                                                                                                                                         
