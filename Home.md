@@ -54,7 +54,7 @@ people. The people who could actually help, those nearby right now, rarely find 
   → every screen has a link to its user story above it; dark mode is in section 5
 - 🏗️ **Architecture diagram (M2):** [architecture-m2.svg](https://github.com/Swent106/Spotted/docs/architecture/architecture.excalidraw)
   · source in the repo: `docs/architecture/`
-- 📱 **M2 APK:** [GitHub Actions run](https://github.com/Swent106/Spotted/actions/runs/43243314966) 
+- 📱 **M2 APK:** [GitHub Actions run](https://github.com/Swent106/Spotted/actions/runs/43368962798) 
   → download **spotted-apk** from the run's **Artifacts** section
 - ✅ **CI and code quality:** [GitHub Actions](https://github.com/Swent106/Spotted/actions/workflows/ci.yml)
   · [SonarCloud](https://sonarcloud.io/project/overview?id=Swent106_Spotted)
