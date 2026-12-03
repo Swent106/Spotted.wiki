@@ -21,7 +21,7 @@ people. The people who could actually help, those nearby right now, rarely find 
 | E2 · Trust & community | Notifications, sharing, trust between users | 🚧 In progress |
 | E3 · Pet identity (NFC) | Link and scan pet tags | ✅ Complete in the M2 APK |
 | E4 · Account & pets | Sign-in, profile, pets | ✅ Complete in the M2 APK |
-| E5 · Animal insights | Learn about lost animals from the data the community collects | 📋 Planned (S6–S8) |
+| E5 · Animal insights | Learn about lost animals from the data the community collects ([privacy approach](Data-Sharing-Privacy)) | 📋 Planned (S6–S8) |
 
 ## Main features
 | Feature | Epic | Status |
