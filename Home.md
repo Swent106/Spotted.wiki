@@ -17,11 +17,11 @@ people. The people who could actually help, those nearby right now, rarely find 
 ## Epics
 | Epic | Goal | Status |
 |---|---|---|
-| E1 · Find my lost pet | Alerts, sightings, map, likely area | ✅ Complete in the M2 APK |
-| E2 · Trust & community | Notifications, sharing, trust between users | 🚧 In progress |
+| E1 · Find my lost pet | Alerts, sightings, map, likely area, offline use | ✅ Complete in the M3 APK |
+| E2 · Trust & community | Notifications, sharing, trust between users | ✅ Mostly done in the M3 APK (block/report screens to come) |
 | E3 · Pet identity (NFC) | Link and scan pet tags | ✅ Complete in the M2 APK |
 | E4 · Account & pets | Sign-in, profile, pets | ✅ Complete in the M2 APK |
-| E5 · Animal insights | Learn about lost animals from the data the community collects ([privacy approach](Data-Sharing-Privacy)) | 📋 Planned (S6–S8) |
+| E5 · Animal insights | Learn about lost animals from the data the community collects ([privacy approach](Data-Sharing-Privacy)) | 🚧 In progress: data collected in M3 |
 
 ## Main features
 | Feature | Epic | Status |
@@ -44,9 +44,55 @@ people. The people who could actually help, those nearby right now, rarely find 
 | Link an NFC tag to a pet and choose the contacts it shows | E3 | ✅ Done (S4, S5) |
 | Scan a pet's NFC tag | E3 | ✅ Done (S5) |
 | Notification when a pet is lost near my home | E2 | ✅ Done (S5) |
-| Share a link that opens an alert | E2 |✅ Done (S5) |
-| Trust score, block/report a user, community vote on false sightings | E2 | 📋 Planned (S6, S7) |
-| Richer pet profile, details of the loss and of sightings | E5 | 📋 Planned (S6, S7) |
+| Share a link that opens an alert | E2 | ✅ Done (S5) |
+| Shared alert links open in the app, on the alert | E2 | ✅ Done (S7) |
+| Richer pet profile: age, sex, size, several photos | E5 | ✅ Done (S7, S8, S9) |
+| Details of the loss ("what happened" step) and optional sighting details | E5 | ✅ Done (S7, S9) |
+| Place a sighting on a map; camera or gallery photo | E1 | ✅ Done (S9) |
+| Likely area drawn on the map, with nearby place names (OpenStreetMap) | E1 | ✅ Done (S8, S9) |
+| Tap a pin on the Map to see the pet; alert detail opens on its map | E1 | ✅ Done (S8, S9) |
+| Community vote on false sightings; the owner can restore a hidden one | E2 | ✅ Done (S7, S8) |
+| Trust badge on sightings (confirmed and false sightings counted) | E2 | ✅ Done (S6, S7) |
+| Pet found: where and how, next steps, full-screen "pet is home" | E1 | ✅ Done (S7, S8, S9) |
+| Thank the helpers who found the pet | E2 | ✅ Done (S7, S9) |
+| My sightings, with what became of each | E1 | ✅ Done (S8, S9) |
+| Settings: theme, notification preferences, sign out, delete account | E4 | ✅ Done (S7, S8, S9) |
+| Optional phone number on the profile, shown on NFC tags | E3 | ✅ Done (S9) |
+| Works offline: publish and close alerts, send sightings later, banner with pending changes | E1 | ✅ Done (S7, S8, S9) |
+| New look: new colours, night map, labelled tab bar, default avatars | – | ✅ Done (S8, S9) |
+| Block or report a user | E2 | 🚧 Logic done (S7, S9), screens to come |
+| Pet sitting, tip wallet on the profile | – | 🔍 Still studying whether to do it |
+
+## M3 deliverables
+- 🎨 **Figma (page "M3"):** [link](https://www.figma.com/design/Bb3hpy0YXe1jnjbBdt3Puk/Spotted-%E2%80%94-App-Screens?node-id=0-1)
+- 🏗️ **Architecture diagram (M3):** [Full Diagram.svg](https://github.com/Swent106/Spotted/blob/main/docs/architecture/Full%20Diagram.svg)
+  · source: [`docs/architecture/architecture.excalidraw`](https://github.com/Swent106/Spotted/blob/main/docs/architecture/architecture.excalidraw)
+- 📱 **M3 APK:** [release v1.0-m3](https://github.com/Swent106/Spotted/releases/tag/v1.0-m3)
+  → download **spotted-v1.0-m3.apk**
+- ✅ **CI and code quality:** [GitHub Actions](https://github.com/Swent106/Spotted/actions/workflows/ci.yml)
+  · [SonarCloud](https://sonarcloud.io/project/overview?id=Swent106_Spotted)
+- 🧪 **End-to-end tests:** `MainUserFlowTest`, `OwnerFlowTest`, `CommunityFlowTest` (new) and
+  `TagScanFlowTest` (new), in `app/src/androidTest/java/com/android/spotted/e2e/`;
+  the [README](https://github.com/Swent106/Spotted#testing) lists the flow each one covers
+- 📶 **Offline mode:** [offline guide](https://github.com/Swent106/Spotted/blob/main/docs/offline.md),
+  what works offline and what is greyed out
+- 💬 **User feedback:** [issue #660](https://github.com/Swent106/Spotted/issues/660), see below
+- 📋 **Scrum board (Product and Sprint Backlogs):** [GitHub Project](https://github.com/orgs/Swent106/projects/1/views/1)
+
+### User feedback on the M3 APK
+Two students outside the team used the M3 APK and told us what they thought
+([#660](https://github.com/Swent106/Spotted/issues/660)).
+
+**What they liked**
+- The app is easy to use and the screens are intuitive and "light", not crowded with small buttons.
+- The navigation: what is in the bottom bar and what is in the top bar.
+- Impossible sightings are refused: one tester reported two sightings far apart, on purpose, and
+  the app refused the second.
+- The history of sightings, to judge whether a pet seen nearby could really be there.
+
+**What to improve**
+- Both found that reporting an alert or a sighting shows too many detail labels at once. In S10 we
+  will move them into a dropdown where you type and see the matching options.
 
 ## M2 deliverables
 - 🎨 **Figma (page "M2"):** [link](https://www.figma.com/design/Bb3hpy0YXe1jnjbBdt3Puk/Spotted---M2?node-id=0-1&t=actjAAXUMMDXUCqN-1)
@@ -67,25 +113,30 @@ people. The people who could actually help, those nearby right now, rarely find 
 - 🏗️ **Architecture diagram:** [Architecture](https://www.figma.com/design/tvUU1ohDCfMZ88Mc32HG7s/Architecture-Diagram?node-id=0-1&p=f&m=dev)
 - 📱 **M1 APK:** [GitHub Actions run](https://github.com/Swent106/Spotted/actions/runs/38860210771)
 
-## Install the M2 app
-- **APK:** [GitHub Actions run](https://github.com/Swent106/Spotted/actions/runs/43243314966)
-  (Artifacts → spotted-apk)
+## Install the M3 app
+- **APK:** [release v1.0-m3](https://github.com/Swent106/Spotted/releases/tag/v1.0-m3)
+  (Assets → spotted-v1.0-m3.apk)
 - **Requirements:** Android 9 or newer, a Google account. NFC features need a phone with NFC.
 
-1. Download the APK on your phone (unzip it first: it comes from the Actions run as a .zip).
+1. Download the APK on your phone.
 2. Open it and allow "Install unknown apps" when Android asks.
 3. Open Spotted and sign in with Google.
 
 **What you can try (use two accounts, one owner and one passerby):**
-1. Owner: sign in → fill in your profile and home area → add a pet (photo from gallery or camera).
-2. Owner: report the pet missing.
-3. Passerby: see the lost pet on Home and on the Map → open it → report a sighting with a photo
-   and the direction it went.
-4. Owner: get the notification → open My alert → confirm the sighting → see the likely area.
-5. Owner: edit or delete a pet, link an NFC tag to it, close the alert.
+1. Owner: sign in → fill in your profile and home area → add a pet with several photos, its age,
+   sex and size.
+2. Owner: report the pet missing and say what happened; share the alert link.
+3. Passerby: open the link, or see the lost pet on Home and on the Map → report a sighting:
+   photo, place on the map, direction, details.
+4. Owner: get the notification → open My alert → confirm or dismiss sightings → see the likely
+   area and nearby places.
+5. Passerby: vote a false sighting; check My sightings in the profile.
+6. Owner: mark the pet as found (where and how) → thank the helpers.
+7. Turn on airplane mode: report a sighting or publish an alert, then turn the network back on.
+8. Settings: switch the theme, choose which notifications you get.
 
-**Not in this APK yet:** scanning a tag, sharing an alert link, notifications for new lost pets
-near your home (all in review, coming in S6).
+**Not in this APK yet:** pet sitting, tip wallet, block/report screens
+(still being studied or in progress).
 
 ## Team
 | Name | GitHub |
@@ -114,4 +165,5 @@ Scrum Master and Product Owner rotate every sprint; see the board for the curren
 3. Start the Firebase emulators: `firebase emulators:start`
 4. Build and test: `./gradlew assembleDebug testDebugUnitTest connectedDebugAndroidTest`
 
-More details: [Git guide](https://github.com/Swent106/Spotted/blob/main/utils/git-guide.md) · [AGENTS.md](https://github.com/Swent106/Spotted/blob/main/AGENTS.md)
+Full commands (unit, instrumented, E2E and rules tests): [README](https://github.com/Swent106/Spotted#readme)
+· [Git guide](https://github.com/Swent106/Spotted/blob/main/utils/git-guide.md) · [AGENTS.md](https://github.com/Swent106/Spotted/blob/main/AGENTS.md)
